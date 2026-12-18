@@ -1,6 +1,6 @@
-# Gaming History: On This Day — support site
+# Video Games: On This Day — support site
 
-The support and privacy pages for the **Gaming History: On This Day** iOS app
+The support and privacy pages for the **Video Games: On This Day** iOS app
 (home-screen name "Game History"), served by GitHub Pages because the App Store
 requires both to be reachable at a public URL.
 
